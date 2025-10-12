@@ -84,6 +84,7 @@ enemies = [
 ]
 
 people = [
+  "wen",
   "Tarnished",
   "warrior",
   "swordfighter",
@@ -131,6 +132,7 @@ people = [
 ]
 
 things = [
+  "wen",
   "item",
   "necessary item",
   "precious item",
@@ -199,6 +201,7 @@ battle_tactics = [
 ]
 
 actions = [
+  "wen",
   "attacking",
   "jump attack",
   "running attack",
@@ -224,6 +227,7 @@ actions = [
 ]
 
 situations = [
+  "wen",
   "morning",
   "noon",
   "evening",
@@ -269,6 +273,7 @@ situations = [
 ]
 
 places = [
+  "wen",
   "high road",
   "checkpoint",
   "bridge",
@@ -329,6 +334,7 @@ body_parts = [
 ]
 
 affinities = [
+  "wen",
   "physical",
   "standard",
   "striking",
@@ -349,6 +355,7 @@ affinities = [
 ]
 
 concepts = [
+  "wen",
   "life",
   "Death",
   "light",
@@ -411,6 +418,7 @@ concepts = [
 ]
 
 phrases = [
+  "wen",
   "good luck",
   "look carefully",
   "listen carefully",
